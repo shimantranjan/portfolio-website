@@ -29,11 +29,10 @@ export default function RootLayout({
     <html lang="en" className={`dark scroll-smooth cursor-none ${instrumentSerif.variable} ${GeistSans.variable} ${GeistMono.variable}`}>
       <body className={`font-sans bg-background text-foreground antialiased min-h-screen flex flex-col selection:bg-accent selection:text-black`}>
         <StarField />
-        <SmoothScroller>
-          <CustomCursor />
-          <Navbar />
-          {children}
-        </SmoothScroller>
+        <SmoothScroller />
+        <CustomCursor />
+        <Navbar />
+        {children}
       </body>
     </html>
   );
