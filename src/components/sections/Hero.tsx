@@ -70,7 +70,7 @@ export const Hero = () => {
             </motion.div>
 
             {/* Content Container */}
-            <div className="relative z-20 flex flex-col items-center justify-center text-center px-6 w-full max-w-7xl mx-auto">
+            <div className="relative z-20 flex flex-col items-center justify-center text-center px-4 md:px-6 w-full max-w-7xl mx-auto">
 
                 {/* Minimal Top Tag */}
                 <motion.div
@@ -90,8 +90,8 @@ export const Hero = () => {
                     variants={containerVariants}
                     initial="hidden"
                     animate="visible"
-                    className="font-display leading-[1.05] tracking-tightest flex flex-wrap justify-center overflow-visible pb-4"
-                    style={{ fontSize: "clamp(64px, 11vw, 180px)" }}
+                    className="font-display leading-[1.05] tracking-tightest flex flex-wrap justify-center overflow-visible pb-4 whitespace-normal sm:whitespace-nowrap sm:break-keep text-[clamp(48px,12vw,120px)]"
+                    style={{ fontSize: "clamp(48px, 12vw, 120px)" }}
                 >
                     {characters.map((char, index) => (
                         <motion.span
@@ -109,7 +109,7 @@ export const Hero = () => {
                     initial={{ opacity: 0, filter: "blur(10px)", y: 20 }}
                     animate={{ opacity: 1, filter: "blur(0px)", y: 0 }}
                     transition={{ duration: 1.2, delay: 1.6, ease: [0.16, 1, 0.3, 1] }}
-                    className="max-w-xl text-base md:text-xl font-sans text-muted leading-[1.6] mt-6 md:mt-10"
+                    className="w-[90%] md:w-full max-w-xl text-[16px] md:text-xl font-sans text-muted leading-[1.6] mt-6 md:mt-10"
                 >
                     Crafting intelligent applications and scalable architectures.
                     A meticulous blend of luxury design and robust backend engineering.

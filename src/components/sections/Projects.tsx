@@ -80,7 +80,7 @@ const ProjectCard = ({ project, index }: { project: ProjectType, index: number }
             variants={variants}
             initial="hidden"
             animate={inView ? "visible" : "hidden"}
-            className={`group relative flex flex-col lg:flex-row gap-8 lg:gap-12 w-full p-8 md:p-12 mb-20 ${glassCard} ${innerGlowHover} overflow-hidden`}
+            className={`group relative flex flex-col lg:flex-row gap-8 lg:gap-12 w-full p-6 md:p-12 mb-16 md:mb-20 ${glassCard} ${innerGlowHover} overflow-hidden`}
             style={{ transformStyle: "preserve-3d", perspective: "1000px" }}
         >
             {/* Giant Faded Number */}
@@ -117,7 +117,7 @@ const ProjectCard = ({ project, index }: { project: ProjectType, index: number }
             </div>
 
             {/* Left/Right Container 2: Mock Browser Window */}
-            <div className={`relative z-10 w-full lg:w-1/2 min-h-[250px] md:min-h-[400px] rounded-2xl bg-black/50 border border-white/5 overflow-hidden flex flex-col group/browser transform transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.02] ${isEven ? 'lg:order-2' : 'lg:order-1'}`}>
+            <div className={`relative z-10 w-full lg:w-1/2 aspect-[4/3] md:aspect-auto md:min-h-[400px] rounded-2xl bg-black/50 border border-white/5 overflow-hidden flex flex-col group/browser transform transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.02] ${isEven ? 'lg:order-2' : 'lg:order-1'}`}>
                 {/* Browser top bar */}
                 <div className="flex items-center px-4 py-3 bg-white/[0.02] border-b border-white/5 w-full">
                     <div className="flex gap-2">
@@ -138,7 +138,7 @@ const ProjectCard = ({ project, index }: { project: ProjectType, index: number }
 
 export const Projects = () => {
     return (
-        <section id="projects" className="py-32 md:py-40 px-6 max-w-6xl mx-auto border-t border-white/5 bg-[#080808]">
+        <section id="projects" className="py-20 px-4 md:py-40 md:px-6 max-w-6xl mx-auto border-t border-white/5 bg-[#080808]">
             <h2 className="text-5xl md:text-8xl font-display leading-[1.1] tracking-tightest mb-16 md:mb-24 text-center">
                 Selected <span className="text-[#9d85e8] italic">Works</span>
             </h2>

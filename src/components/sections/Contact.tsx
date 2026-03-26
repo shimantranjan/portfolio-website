@@ -80,7 +80,7 @@ const socials = [
 
 export const Contact = () => {
     return (
-        <section id="contact" className="min-h-screen flex flex-col items-center justify-center py-40 px-6 relative overflow-hidden bg-transparent border-t border-white/5">
+        <section id="contact" className="min-h-screen flex flex-col items-center justify-center py-20 px-4 md:py-40 md:px-6 relative overflow-hidden bg-transparent border-t border-white/5">
             {/* Top label */}
             <span className="text-xs tracking-[0.3em] text-white/30 uppercase font-mono mb-12 relative z-10 text-center flex items-center gap-2">
                 <span className="text-[#9d85e8]">•</span> Available for opportunities
@@ -88,10 +88,10 @@ export const Contact = () => {
 
             {/* Main heading */}
             <div className="relative z-10 flex flex-col items-center select-none w-full max-w-5xl">
-                <h2 className="text-center font-display italic text-[clamp(48px,8vw,96px)] text-white/90 leading-[1.1] mb-2">
+                <h2 className="text-center font-display italic text-[clamp(36px,8vw,96px)] text-white/90 leading-[1.1] mb-2 px-2">
                     Let&apos;s build something
                 </h2>
-                <h2 className="text-center font-display text-[clamp(48px,8vw,96px)] text-white/90 leading-[1.1] mb-16">
+                <h2 className="text-center font-display text-[clamp(36px,8vw,96px)] text-white/90 leading-[1.1] mb-16 px-2">
                     extraordinary.
                 </h2>
             </div>
@@ -99,9 +99,9 @@ export const Contact = () => {
             {/* Email as a styled link */}
             <a
                 href="mailto:shimantranjan2@gmail.com"
-                className="group relative z-10 flex items-center gap-3 mb-16 border border-white/10 rounded-full px-6 py-3 md:px-8 md:py-4 hover:border-[#9d85e8]/40 transition-all duration-300 backdrop-blur-sm bg-white/[0.03]"
+                className="group relative z-10 flex items-center justify-between gap-3 mb-16 border border-white/10 rounded-full px-5 py-3 md:px-8 md:py-4 hover:border-[#9d85e8]/40 transition-all duration-300 backdrop-blur-sm bg-white/[0.03] w-[90vw] md:w-auto"
             >
-                <span className="font-mono text-white/60 text-xs md:text-sm group-hover:text-white/90 transition-colors">
+                <span className="font-mono text-white/60 text-[11px] sm:text-xs md:text-sm group-hover:text-white/90 transition-colors truncate">
                     shimantranjan2@gmail.com
                 </span>
                 <span className="text-[#9d85e8] group-hover:translate-x-1 transition-transform">
@@ -117,7 +117,7 @@ export const Contact = () => {
             </div>
 
             {/* Social links row */}
-            <div className="flex gap-10 mt-16 relative z-10">
+            <div className="flex flex-wrap justify-center gap-6 sm:gap-10 mt-12 sm:mt-16 relative z-10">
                 {socials.map(s => (
                     <a key={s.name} href={s.href} target="_blank" rel="noreferrer"
                         className="flex flex-col items-center gap-2 group cursor-none">

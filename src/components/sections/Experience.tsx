@@ -38,8 +38,8 @@ export const Experience = () => {
     const scaleY = useTransform(scrollYProgress, [0, 1], [0, 1]);
 
     return (
-        <section ref={containerRef} id="experience" className="py-32 relative bg-background border-t border-white/5">
-            <div className="max-w-4xl mx-auto px-6 relative z-10 font-sans">
+        <section ref={containerRef} id="experience" className="py-20 px-4 md:py-40 md:px-6 relative bg-background border-t border-white/5">
+            <div className="max-w-4xl mx-auto relative z-10 font-sans">
 
                 <motion.h2
                     initial={{ opacity: 0, y: 40, filter: "blur(8px)" }}
@@ -83,7 +83,7 @@ export const Experience = () => {
                                     whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                                     viewport={{ once: true, margin: "-15%" }}
                                     transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-                                    className="flex-1 pl-8 md:pl-0"
+                                    className="flex-1 pl-6 md:pl-0"
                                 >
                                     <h3 className="text-2xl font-display tracking-tight text-foreground mb-1">{item.role}</h3>
                                     <h4 className="text-base text-accent font-mono mb-6">{item.company} <span className="md:hidden text-muted opacity-50 ml-2">[{item.year}]</span></h4>

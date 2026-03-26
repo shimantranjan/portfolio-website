@@ -51,10 +51,10 @@ export const Navbar = () => {
             }}
             animate={hidden ? "hidden" : "visible"}
             transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed top-6 left-0 right-0 z-50 flex justify-center pointer-events-none px-4"
+            className="fixed top-6 left-0 right-0 z-50 flex justify-center pointer-events-none px-4 w-full overflow-hidden"
         >
-            <nav className="pointer-events-auto flex items-center gap-2 sm:gap-6 px-4 py-2 sm:px-6 sm:py-3 rounded-full bg-surface/60 backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.4)]">
-                <a href="#" className="hidden sm:block text-lg font-display tracking-tight text-foreground pr-4 border-r border-white/10">
+            <nav className="pointer-events-auto flex items-center gap-1 sm:gap-6 px-3 py-2 sm:px-6 sm:py-3 rounded-full bg-surface/60 backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.4)] max-w-full overflow-x-auto scrollbar-hide">
+                <a href="#" className="hidden sm:block text-lg font-display tracking-tight text-foreground pr-4 border-r border-white/10 shrink-0">
                     <span className="text-accent">S</span>R
                 </a>
 
@@ -82,7 +82,7 @@ export const Navbar = () => {
                     })}
                 </ul>
 
-                <div className="flex items-center gap-3 pl-2 sm:pl-4 border-l border-white/10">
+                <div className="flex items-center gap-2 sm:gap-3 pl-2 sm:pl-4 border-l border-white/10 shrink-0">
                     <a href="https://github.com/shimantranjan" target="_blank" rel="noreferrer" className="text-muted hover:text-foreground transition-colors p-2 rounded-full hover:bg-white/5">
                         <Github className="w-4 h-4 sm:w-5 sm:h-5" />
                     </a>

@@ -5,7 +5,7 @@ const skillsGroup2 = ["Node.js", "Python", "FastAPI", "TensorFlow", "PostgreSQL"
 
 export const Skills = () => {
     return (
-        <section id="skills" className="py-24 md:py-32 overflow-hidden border-y border-white/[0.04] bg-background relative flex flex-col gap-6">
+        <section id="skills" className="py-16 px-4 md:py-32 md:px-0 overflow-hidden border-y border-white/[0.04] bg-background relative flex flex-col gap-6">
 
             {/* Row 1 - Left to Right */}
             <div className="relative flex w-full overflow-hidden group">

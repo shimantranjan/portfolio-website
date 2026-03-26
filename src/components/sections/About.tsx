@@ -4,8 +4,8 @@ import { motion } from "framer-motion";
 
 export const About = () => {
     return (
-        <section id="about" className="py-32 relative bg-background border-t border-white/5">
-            <div className="max-w-7xl mx-auto px-6 relative z-10 flex flex-col md:flex-row items-center gap-16 md:gap-24">
+        <section id="about" className="py-20 px-4 md:py-32 md:px-6 relative bg-background border-t border-white/5">
+            <div className="max-w-7xl mx-auto relative z-10 flex flex-col md:flex-row items-center gap-10 md:gap-24">
 
                 {/* Asymmetric Left Portrait Placeholder */}
                 <motion.div
@@ -13,7 +13,7 @@ export const About = () => {
                     whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                     viewport={{ once: true, margin: "-15%" }}
                     transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-                    className="w-full md:w-5/12 aspect-[3/4] relative rounded-2xl overflow-hidden bg-surface border border-white/5 shadow-2xl group"
+                    className="w-full max-w-[280px] md:max-w-none md:w-5/12 aspect-[3/4] relative rounded-2xl overflow-hidden bg-surface border border-white/5 shadow-2xl group mx-auto md:mx-0"
                 >
                     {/* Inner glowing aesthetic abstract replacing a flat image */}
                     <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(157,133,232,0.05),transparent_50%)]" />
