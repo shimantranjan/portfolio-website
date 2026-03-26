@@ -2,26 +2,122 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  body {
+    @apply bg-background text-foreground;
   }
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
 }
 
 @layer utilities {
-  .text-balance {
-    text-wrap: balance;
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-foreground to-foreground/50;
   }
+
+  .glass {
+    @apply bg-surface border border-white/5 backdrop-blur-xl shadow-2xl;
+  }
+
+  .glass-hover {
+    @apply hover:bg-surface-hover hover:border-accent/40 transition-all duration-300;
+  }
+}
+
+/* Fixed starfield layer — sits behind everything */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(88, 60, 180, 0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 30% at 80% 20%, rgba(120, 80, 220, 0.06) 0%, transparent 50%),
+    radial-gradient(ellipse 30% 20% at 20% 80%, rgba(60, 40, 140, 0.08) 0%, transparent 50%),
+    #06060a;
+}
+
+/* Animated subtle nebula drift */
+body::after {
+  content: '';
+  position: fixed;
+  inset: -50%;
+  z-index: -1;
+  width: 200%;
+  height: 200%;
+  background:
+    radial-gradient(ellipse 20% 15% at 30% 40%, rgba(100, 60, 200, 0.04) 0%, transparent 60%),
+    radial-gradient(ellipse 15% 10% at 70% 60%, rgba(80, 50, 160, 0.03) 0%, transparent 60%);
+  animation: nebulaDrift 30s ease-in-out infinite alternate;
+}
+
+@keyframes nebulaDrift {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  100% {
+    transform: translate(2%, 1%) rotate(0.5deg);
+  }
+}
+
+::selection {
+  background-color: #9d85e8;
+  color: #080808;
+}
+
+/* Smooth Scrolling resets */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar but keep functionality */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+/* Custom marquee classes that don't rely only on standard tailwind plugins */
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+  min-width: 200%;
+}
+
+.animate-marquee-reverse {
+  animation: marquee-reverse 30s linear infinite;
+  min-width: 200%;
+}
+
+.animation-pause {
+  animation-play-state: paused;
 }
