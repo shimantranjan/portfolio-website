@@ -60,8 +60,11 @@ body::after {
 }
 
 ::selection {
-  background-color: #9d85e8;
-  color: #080808;
+  background: transparent;
+}
+
+::-moz-selection {
+  background: transparent;
 }
 
 /* Smooth Scrolling resets */
@@ -71,6 +74,9 @@ html {
 
 * {
   -webkit-overflow-scrolling: touch;
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+  cursor: none !important;
 }
 
 /* Hide scrollbar but keep functionality */
